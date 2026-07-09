@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ಮಲೆನಾಡಿನ ಉತ್ಪನ್ನಗಳು - ಶುದ್ಧ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        :root {
+            --primary-color: #1b4332;   /* Deep Forest Green */
+            --primary-light: #2d6a4f;   /* Forest Accent */
+            --accent-gold: #d4a373;     /* Warm Sand/Gold */
+            --text-dark: #212529;       /* Charcoal */
+            --text-light: #6c757d;      /* Muted Gray */
+            --bg-light: #f8f9fa;        /* Soft Off-White */
+            --white: #ffffff;
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+            --shadow-md: 0 8px 24px rgba(0,0,0,0.08);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans Kannada', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .gold-text {
+            color: var(--accent-gold);
+        }
+
+        /* Header & Nav */
+        header {
+            background: var(--white);
+            box-shadow: var(--shadow-sm);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .logo-icon {
+            color: var(--primary-light);
+            width: 24px;
+            height: 24px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-light);
+        }
+
+        .cart-btn {
+            background: var(--bg-light);
+            border: none;
+            padding: 10px;
+            border-radius: 50%;
+            cursor: pointer;
+            position: relative;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cart-btn:hover {
+            background: #e2e8f0;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -4px;
+            right: -4px;
+            background: var(--accent-gold);
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 11px;
+            padding: 2px 6px;
+            border-radius: 12px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1b4332 0%, #081c15 100%);
+            color: var(--white);
+            padding: 60px 0;
+            overflow: hidden;
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .hero-content {
+            z-index: 2;
+        }
+
+        .badge {
+            background: rgba(212, 163, 115, 0.15);
+            color: var(--accent-gold);
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 16px;
+            border: 1px solid rgba(212, 163, 115, 0.25);
+        }
+
+        .hero-content h1 {
+            font-size: 36px;
+            line-height: 1.4;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero-content p {
+            color: #d8f3dc;
+            font-size: 16px;
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            font-size: 14px;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--accent-gold);
+            color: var(--primary-color);
+            box-shadow: 0 4px 14px rgba(212, 163, 115, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: #c59262;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1.5px solid rgba(255, 255, 255, 0.4);
+            color: var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 480px;
+            height: 360px;
+            object-fit: cover;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border: 4px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Features Section */
+        .features {
+            padding: 40px 0;
+            margin-top: -40px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+        }
+
+        .feature-card {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .feature-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .feature-details {
+            padding: 20px;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 8px;
+            font-size: 16px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 13px;
+        }
+
+        /* Products Section */
+        .products-section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 28px;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .section-title p {
+            color: var(--text-light);
+            font-size: 15px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            border: 1px solid rgba(0,0,0,0.02);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-4px);
+        }
+
+        .prod-img-wrapper {
+            position: relative;
+            width: 100%;
+            height: 240px;
+            overflow: hidden;
+            background: #f1f3f5;
+        }
+
+        .prod-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .prod-img-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .product-info {
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .product-info h3 {
+            font-size: 18px;
+            margin-bottom: 6px;
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+        .product-info .category {
+            color: var(--primary-light);
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            background: #e8f5e9;
+            display: inline-block;
+            padding: 2px 10px;
+            border-radius: 30px;
+            align-self: flex-start;
+        }
+
+        .add-to-cart-btn {
+            width: 100%;
+            background: var(--primary-color);
+            color: var(--white);
+            border: none;
+            padding: 12px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            transition: var(--transition);
+            margin-top: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .add-to-cart-btn:hover {
+            background: var(--primary-light);
+        }
+
+        /* Contact & Social Section */
+        .contact-section {
+            background: #edf2f4;
+            padding: 60px 0;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .contact-info h2 {
+            color: var(--primary-color);
+            font-size: 28px;
+            margin-bottom: 16px;
+            font-weight: 700;
+        }
+
+        .contact-info p {
+            color: var(--text-light);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: var(--white);
+            padding: 18px;
+            border-radius: 16px;
+            text-decoration: none;
+            color: var(--text-dark);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .contact-item:hover {
+            transform: translateX(4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-item i {
+            width: 24px;
+            height: 24px;
+            flex-shrink: 0;
+        }
+
+        .contact-item h4 {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .contact-item p {
+            margin: 0;
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        .icon-call { color: var(--primary-light); }
+        .icon-wa { color: #25d366; }
+
+        .social-box {
+            background: var(--white);
+            padding: 36px;
+            border-radius: 24px;
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+        }
+
+        .social-box h3 { 
+            margin-bottom: 12px; 
+            font-size: 20px;
+            color: var(--primary-color);
+        }
+
+        .social-box p {
+            color: var(--text-light);
+            font-size: 14px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+            margin-top: 24px;
+        }
+
+        .social-btn {
+            flex: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px;
+            border-radius: 12px;
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+
+        .social-btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(0.9);
+        }
+
+        .facebook { background: #1877f2; }
+        .instagram { background: #e1306c; }
+
+        /* Side Cart Slide Drawer */
+        .cart-drawer {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            max-width: 400px;
+            height: 100%;
+            background: var(--white);
+            box-shadow: -8px 0 32px rgba(0,0,0,0.15);
+            z-index: 200;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-drawer.active { right: 0; }
+
+        .cart-header {
+            padding: 24px;
+            border-bottom: 1px solid #e9ecef;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cart-header h3 {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .close-cart-btn {
+            background: none;
+            border: none;
+            font-size: 28px;
+            cursor: pointer;
+            color: var(--text-light);
+        }
+
+        .cart-body {
+            padding: 24px;
+            flex: 1;
+            overflow-y: auto;
+        }
+
+        .empty-msg {
+            color: var(--text-light);
+            text-align: center;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+        .cart-items-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .cart-items-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            background: var(--bg-light);
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .cart-items-list button {
+            background: none;
+            border: none;
+            color: #fa5252;
+            cursor: pointer;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .cart-footer {
+            padding: 24px;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            justify-content: center;
+            border-radius: 12px;
+        }
+
+        .cart-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(4px);
+            z-index: 150;
+            display: none;
+        }
+
+        .cart-overlay.active { display: block; }
+
+        footer {
+            background: var(--primary-color);
+            color: rgba(255,255,255,0.6);
+            text-align: center;
+            padding: 24px 20px;
+            font-size: 13px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        /* --- MOBILE-FIRST RESPONSIVE FIXES --- */
+        @media (max-width: 992px) {
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 32px;
+                text-align: center;
+            }
+            .hero-content h1 { font-size: 30px; }
+            .hero-content p { margin: 0 auto 24px; }
+            .hero-buttons { justify-content: center; }
+            .hero-image img { max-width: 100%; height: 280px; }
+            .grid-2 { grid-template-columns: 1fr; gap: 32px; }
+        }
+
+        @media (max-width: 600px) {
+            .nav-links { display: none; } /* Keeps clean minimal header bar on mobile */
+            .hero-content h1 { font-size: 26px; }
+            .section-title h2 { font-size: 24px; }
+            .product-grid { grid-template-columns: 1fr; }
+            .social-links { flex-direction: column; }
+            .social-btn { width: 100%; }
+            .cart-drawer { max-width: 100%; } /* Edge to edge screen drawer layout for mobile UI */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <i data-lucide="leaf" class="logo-icon"></i>
+                <span>ಮಲೆನಾಡಿನ <span class="gold-text">ಉತ್ಪನ್ನಗಳು</span></span>
+            </div>
+            <nav class="nav-links">
+                <a href="#home">ಮುಖಪುಟ</a>
+                <a href="#products">ನಮ್ಮ ಉತ್ಪನ್ನಗಳು</a>
+                <a href="#contact">ಸಂಪರ್ಕಿಸಿ</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-btn" onclick="toggleCart()" aria-label="Open basket">
+                    <i data-lucide="shopping-basket"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">100% ಸ್ವಾಭಾವಿಕ ಮಲೆನಾಡಿನ ಸವಿರುಚಿ</span>
+                <h1>ಮಲೆನಾಡಿನ ಉತ್ಪನ್ನಗಳು <br><span class="gold-text">ಈಗ ನಿಮ್ಮ ಮನೆ ಬಾಗಿಲಿಗೆ</span></h1>
+                <p>ಪ್ರಕೃತಿಯ ಸುವಾಸನೆ ನಿಮ್ಮ ಜೀವನದಡೆಗೆ. ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಹಸಿರು ಮಡಿಲಿನಿಂದ ನೇರವಾಗಿ ಸಂಗ್ರಹಿಸಿದ ಅತ್ಯಂತ ನೈಸರ್ಗಿಕ, ಶುದ್ಧ ಮತ್ತು ಆರೋಗ್ಯಕರ ಆಹಾರ ಪದಾರ್ಥಗಳು.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">ಉತ್ಪನ್ನಗಳನ್ನು ವೀಕ್ಷಿಸಿ</a>
+                    <a href="https://wa.me/916361431708" target="_blank" class="btn btn-secondary">
+                        <i data-lucide="phone"></i> ವಾಟ್ಸಾಪ್ ಮೂಲಕ ಆರ್ಡರ್ ಮಾಡಿ
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1599940824399-b87987ceb72a?auto=format&fit=crop&q=80&w=800" alt="ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಸುಂದರ ಮಲೆನಾಡು ತೋಟ">
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container grid-4">
+            <div class="feature-card">
+                <img src="https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&q=80&w=400" alt="ಸಾಂಪ್ರದಾಯಿಕ ಆಹಾರ ಸಂಸ್ಕರಣೆ">
+                <div class="feature-details">
+                    <h3>ಶುದ್ಧ & ಸಾಂಪ್ರದಾಯಿಕ</h3>
+                    <p>ಯಾವುದೇ ರಾಸಾಯನಿಕಗಳಿಲ್ಲದ ಅಪ್ಪಟ ಹಳ್ಳಿಯ ಸಾಂಪ್ರದಾಯಿಕ ಪದ್ಧತಿಯಲ್ಲಿ ತಯಾರಿಕೆ.</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <img src="https://images.unsplash.com/photo-1606857521015-7f9fcf423740?auto=format&fit=crop&q=80&w=400" alt="ಸ್ವಚ್ಛತೆ ಮತ್ತು ಶುಚಿತ್ವ">
+                <div class="feature-details">
+                    <h3>ಸ್ವಚ್ಛ ಹಾಗೂ ಶುಚಿ</h3>
+                    <p>ಪೂರ್ಣ ಪ್ರಮಾಣದ ಅತ್ಯಂತ ಸುರಕ್ಷಿತ ಹಾಗೂ ಆರೋಗ್ಯಕರ ಪರಿಸರದಲ್ಲಿ ಪ್ಯಾಕಿಂಗ್.</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&q=80&w=400" alt="ಆರೋಗ್ಯಕರ ಆಹಾರ ಪದ್ಧತಿ">
+                <div class="feature-details">
+                    <h3>ಆರೋಗ್ಯಕರ & ನಂಬಿಕೆ</h3>
+                    <p>ನಿಮ್ಮ ಮತ್ತು ನಿಮ್ಮ ಮಕ್ಕಳ ಉತ್ತಮ ಆರೋಗ್ಯ ಕಾಯ್ದುಕೊಳ್ಳಲು ನಮ್ಮ ನಂಬಿಕಸ್ಥ ಬ್ರಾಂಡ್.</p>
+                </div>
+            </div>
+            <div class="feature-card">
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=400" alt="ಮನೆ ಬಾಗಿಲಿಗೆ ಉಚಿತ ಡೆಲಿವರಿ">
+                <div class="feature-details">
+                    <h3>ಮನೆಗೆ ನೇರ ಡೆಲಿವರಿ</h3>
+                    <p>ನೀವು ಎಲ್ಲೇ ಇದ್ದರೂ ನಿಮ್ಮ ಮನೆ ಬಾಗಿಲಿಗೆ ಸುರಕ್ಷಿತವಾಗಿ ತಲುಪಿಸುವ ಜವಾಬ್ದಾರಿ ನಮ್ಮದು.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>ನಮ್ಮ ಉತ್ಪನ್ನಗಳ ಪಟ್ಟಿ (Our Products)</h2>
+                <p>ನಮ್ಮಲ್ಲಿ ಲಭ್ಯವಿರುವ ಅತ್ಯುತ್ತಮ ಶ್ರೇಣಿಯ ಗೃಹಬಳಕೆ ನೈಸರ್ಗಿಕ ಪದಾರ್ಥಗಳನ್ನು ಆಯ್ದುಕೊಳ್ಳಿ.</p>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="prod-img-wrapper">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQez7l9rRF3ObERDJHHNqklJuxQqx3eNYCJZD5wYAhKxQWdd_lfnSY71ds&s=10" alt="ಶುದ್ಧ ಹಸುವಿನ ತುಪ್ಪ">
+                    </div>
+                    <div class="product-info">
+                        <h3>ಶುದ್ಧ ಹಸುವಿನ ತುಪ್ಪ (Desi Ghee)</h3>
+                        <p class="category">ಡೈರಿ ಉತ್ಪನ್ನಗಳು</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('ಶುದ್ಧ ಹಸುವಿನ ತುಪ್ಪ (Desi Ghee)')">
+                            <i data-lucide="plus-circle"></i> ಬಾಸ್ಕೆಟ್‌ಗೆ ಸೇರಿಸಿ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="prod-img-wrapper">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-3BU1EdKBzCrnEbBU1W8c5pzwkf9XUEr8hLUa0Etmyg&s=10" alt="ಅಪ್ಪಟ ಜೇನುತುಪ್ಪ">
+                    </div>
+                    <div class="product-info">
+                        <h3>ಅಪ್ಪಟ ಜೇನುತುಪ್ಪ (Natural Honey)</h3>
+                        <p class="category">ನೈಸರ್ಗಿಕ ಸಿಹಿ</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('ಅಪ್ಪಟ ಜೇನುತುಪ್ಪ (Natural Honey)')">
+                            <i data-lucide="plus-circle"></i> ಬಾಸ್ಕೆಟ್‌ಗೆ ಸೇರಿಸಿ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="prod-img-wrapper">
+                        <img src="https://cdn2.stylecraze.com/wp-content/uploads/2013/06/17-Amazing-Benefits-Of-Black-Pepper-For-Skin-Hair-And-Health.jpg.webp" alt="ಮಲೆನಾಡಿನ ಕಾಳು ಮೆಣಸು">
+                    </div>
+                    <div class="product-info">
+                        <h3>ಕಾಳು ಮೆಣಸು (Black Pepper)</h3>
+                        <p class="category">ಸಾಂಬಾರ ಪದಾರ್ಥಗಳು</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('ಕಾಳು ಮೆಣಸು (Black Pepper)')">
+                            <i data-lucide="plus-circle"></i> ಬಾಸ್ಕೆಟ್‌ಗೆ ಸೇರಿಸಿ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="prod-img-wrapper">
+                        <img src="https://i0.wp.com/mariasmenu.com/wp-content/uploads/Banana-Chips.png?fit=650%2C869&ssl=1" alt="ಶುದ್ಧ ಕೊಬ್ಬರಿ ಎಣ್ಣೆಯ ಬಾಳೆಕಾಯಿ ಚಿಪ್ಸ್">
+                    </div>
+                    <div class="product-info">
+                        <h3>ಬಾಳೆಕಾಯಿ ಚಿಪ್ಸ್ (Banana Chips)</h3>
+                        <p class="category">ರುಚಿಕರ ತಿಂಡಿಗಳು</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('ಬಾಳೆಕಾಯಿ ಚಿಪ್ಸ್ (Banana Chips)')">
+                            <i data-lucide="plus-circle"></i> ಬಾಸ್ಕೆಟ್‌ಗೆ ಸೇರಿಸಿ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="prod-img-wrapper">
+                        <img src="https://www.spiceupthecurry.com/wp-content/uploads/2018/01/bisi-bele-bath-powder-recipe-7.jpg" alt="ಬಿಸಿಬೇಳೆಬಾತ್ ಮಸಾಲಾ ಪೌಡರ್">
+                    </div>
+                    <div class="product-info">
+                        <h3>ಬಿಸಿಬೇಳೆಬಾತ್ ಮಿಕ್ಸ್ (Bisi Bele Bath)</h3>
+                        <p class="category">ಮಸಾಲಾ ಪುಡಿಗಳು</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('ಬಿಸಿಬೇಳೆಬಾತ್ ಮಿಕ್ಸ್ (Bisi Bele Bath)')">
+                            <i data-lucide="plus-circle"></i> ಬಾಸ್ಕೆಟ್‌ಗೆ ಸೇರಿಸಿ
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="prod-img-wrapper">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTACQmw-D2zQArDfsaJG-iLBfsa-T11WkFCMGe-Qhj4cA&s=10" alt="ಮಲೆನಾಡಿನ ಅರಿಶಿನ ಪುಡಿ">
+                    </div>
+                    <div class="product-info">
+                        <h3>ಅರಿಶಿನ ಪುಡಿ (Turmeric Powder)</h3>
+                        <p class="category">ಮಸಾಲಾ ಪುಡಿಗಳು</p>
+                        <button class="add-to-cart-btn" onclick="addToCart('ಅರಿಶಿನ ಪುಡಿ (Turmeric Powder)')">
+                            <i data-lucide="plus-circle"></i> ಬಾಸ್ಕೆಟ್‌ಗೆ ಸೇರಿಸಿ
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container grid-2">
+            <div class="contact-info">
+                <h2>ಈಗಲೇ ನಿಮ್ಮ ಮನೆಗೆ ತರಿಸಿಕೊಳ್ಳಿ</h2>
+                <p>ಯಾವುದೇ ಆನ್‌ಲೈನ್ ಪಾವತಿಯ ತೊಂದರೆ ಇರುವುದಿಲ್ಲ. ನೇರವಾಗಿ ಕರೆ ಅಥವಾ ವಾಟ್ಸಾಪ್ ಸಂದೇಶ ಕಳುಹಿಸುವ ಮೂಲಕ ಸುಲಭವಾಗಿ ನಿಮ್ಮ ವಸ್ತುಗಳನ್ನು ಬುಕ್ ಮಾಡಿ.</p>
+                
+                <div class="contact-methods">
+                    <a href="tel:+916361431708" class="contact-item">
+                        <i data-lucide="phone-call" class="icon-call"></i>
+                        <div>
+                            <h4>ಕರೆ ಮಾಡಲು ಇಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಿ</h4>
+                            <p>+91 6361431708</p>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/916361431708" target="_blank" class="contact-item">
+                        <i data-lucide="message-square" class="icon-wa"></i>
+                        <div>
+                            <h4>ವಾಟ್ಸಾಪ್ ಸಂದೇಶ ಕಳುಹಿಸಿ</h4>
+                            <p>ಕ್ಲಿಕ್ ಮಾಡಿ ಮತ್ತು ಚಾಟ್ ಪ್ರಾರಂಭಿಸಿ</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="social-box">
+                <h3>ಸೋಶಿಯಲ್ ಮೀಡಿಯಾದಲ್ಲಿ ಕನೆಕ್ಟ್ ಆಗಿರಿ</h3>
+                <p>ಮಲೆನಾಡಿನ ಹೊಸ ಬಗೆಯ ಉತ್ಪನ್ನಗಳು, ವಿಶೇಷ ಕೊಡುಗೆಗಳು ಮತ್ತು ಆರೋಗ್ಯಕರ ಅಡುಗೆ ಸಲಹೆಗಳಿಗಾಗಿ ಫಾಲೋ ಮಾಡಿ.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn facebook"><i data-lucide="facebook"></i> Facebook</a>
+                    <a href="#" class="social-btn instagram"><i data-lucide="instagram"></i> Instagram</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="cartDrawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>ನಿಮ್ಮ ಆರ್ಡರ್ ಬಾಸ್ಕೆಟ್</h3>
+            <button onclick="toggleCart()" class="close-cart-btn" aria-label="Close basket">&times;</button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <p class="empty-msg">ನಿಮ್ಮ ಬಾಸ್ಕೆಟ್ ಇನ್ನು ಖಾಲಿ ಇದೆ.</p>
+        </div>
+        <div class="cart-footer">
+            <a id="whatsappCheckout" href="https://wa.me/916361431708" target="_blank" class="btn btn-primary checkout-btn">ವಾಟ್ಸಾಪ್ ಮೂಲಕ ಆರ್ಡರ್ ಕಳುಹಿಸಿ</a>
+        </div>
+    </div>
+    <div id="cartOverlay" class="cart-overlay" onclick="toggleCart()"></div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ಮಲೆನಾಡಿನ ಉತ್ಪನ್ನಗಳು. ಎಲ್ಲ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ. | ಆರೋಗ್ಯಕರ ಆಹಾರವೇ ಆನಂದಮಯ ಜೀವನ.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Init vector stroke icons
+        lucide.createIcons();
+
+        let basket = [];
+
+        function toggleCart() {
+            document.getElementById('cartDrawer').classList.toggle('active');
+            document.getElementById('cartOverlay').classList.toggle('active');
+        }
+
+        function addToCart(itemName) {
+            basket.push(itemName);
+            updateCartUI();
+            
+            // Auto open the drawer when a user adds something for better phone application UX
+            document.getElementById('cartDrawer').classList.add('active');
+            document.getElementById('cartOverlay').classList.add('active');
+        }
+
+        function updateCartUI() {
+            const countElements = document.querySelectorAll('.cart-count');
+            countElements.forEach(el => el.innerText = basket.length);
+
+            const cartBody = document.getElementById('cartBody');
+            if (basket.length === 0) {
+                cartBody.innerHTML = '<p class="empty-msg">ನಿಮ್ಮ ಬಾಸ್ಕೆಟ್ ಇನ್ನು ಖಾಲಿ ಇದೆ.</p>';
+            } else {
+                let html = '<ul class="cart-items-list">';
+                basket.forEach((item, index) => {
+                    html += `<li><span>${item}</span><button onclick="removeItem(${index})" aria-label="Remove item">&times;</button></li>`;
+                });
+                html += '</ul>';
+                cartBody.innerHTML = html;
+            }
+
+            // Create customized text template automatically parsed for WhatsApp app integration
+            const text = encodeURIComponent(`ನಮಸ್ಕಾರ, ಮಲೆನಾಡಿನ ಉತ್ಪನ್ನಗಳ ವೆಬ್‌ಸೈಟ್‌ನಿಂದ ನಾನು ಈ ಕೆಳಗಿನ ವಸ್ತುಗಳನ್ನು ಖರೀದಿಸಲು ಇಷ್ಟಪಡುತ್ತೇನೆ:\n\n${basket.map(i => `✅ ${i}`).join('\n')}\n\nದಯವಿಟ್ಟು ಹೆಚ್ಚಿನ ವಿವರಗಳನ್ನು ಹಾಗೂ ಡೆಲಿವರಿ ಪ್ರಕ್ರಿಯೆಯನ್ನು ತಿಳಿಸಿ.`);
+            document.getElementById('whatsappCheckout').href = `https://wa.me/916361431708?text=${text}`;
+        }
+
+        function removeItem(index) {
+            event.stopPropagation();
+            basket.splice(index, 1);
+            updateCartUI();
+        }
+    </script>
+</body>
+</html>
